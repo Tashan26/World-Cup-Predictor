@@ -2,56 +2,56 @@
   {
     "player": "Kylian Mbappe",
     "team": "France",
-    "score": 101.76599999999999,
-    "probability": 4.9
+    "score": 102.012,
+    "probability": 4.91
   },
   {
     "player": "Vinicius Junior",
     "team": "Brazil",
-    "score": 99.084,
+    "score": 99.162,
     "probability": 4.77
   },
   {
     "player": "Lionel Messi",
     "team": "Argentina",
-    "score": 96.96799999999999,
+    "score": 97.094,
     "probability": 4.67
   },
   {
     "player": "Rodrygo",
     "team": "Brazil",
-    "score": 93.604,
+    "score": 93.68199999999999,
     "probability": 4.51
   },
   {
     "player": "Lautaro Martinez",
     "team": "Argentina",
-    "score": 93.24799999999999,
+    "score": 93.374,
     "probability": 4.49
   },
   {
     "player": "Julian Alvarez",
     "team": "Argentina",
-    "score": 92.32799999999999,
-    "probability": 4.44
+    "score": 92.454,
+    "probability": 4.45
   },
   {
     "player": "Ousmane Dembele",
     "team": "France",
-    "score": 90.196,
-    "probability": 4.34
+    "score": 90.44200000000001,
+    "probability": 4.35
   },
   {
     "player": "Antoine Griezmann",
     "team": "France",
-    "score": 89.64599999999999,
-    "probability": 4.32
+    "score": 89.892,
+    "probability": 4.33
   },
   {
     "player": "Harry Kane",
     "team": "England",
-    "score": 89.25,
-    "probability": 4.3
+    "score": 89.01599999999999,
+    "probability": 4.28
   },
   {
     "player": "Erling Haaland",
@@ -62,25 +62,25 @@
   {
     "player": "Jude Bellingham",
     "team": "England",
-    "score": 84.12,
-    "probability": 4.05
+    "score": 83.886,
+    "probability": 4.04
   },
   {
     "player": "Lamine Yamal",
     "team": "Spain",
-    "score": 83.136,
-    "probability": 4
+    "score": 82.998,
+    "probability": 3.99
   },
   {
     "player": "Netherlands Main Forward",
     "team": "Netherlands",
-    "score": 79.00399999999999,
-    "probability": 3.8
+    "score": 78.842,
+    "probability": 3.79
   },
   {
     "player": "Jamal Musiala",
     "team": "Germany",
-    "score": 78.244,
+    "score": 78.262,
     "probability": 3.77
   },
   {
@@ -92,13 +92,13 @@
   {
     "player": "Uruguay Main Forward",
     "team": "Uruguay",
-    "score": 76.346,
-    "probability": 3.68
+    "score": 76.364,
+    "probability": 3.67
   },
   {
     "player": "Cristiano Ronaldo",
     "team": "Portugal",
-    "score": 75.978,
+    "score": 76.032,
     "probability": 3.66
   },
   {
@@ -114,22 +114,22 @@
     "probability": 3.61
   },
   {
-    "player": "Netherlands Creative Midfielder",
-    "team": "Netherlands",
-    "score": 74.77399999999999,
+    "player": "Morocco Main Forward",
+    "team": "Morocco",
+    "score": 74.75999999999999,
     "probability": 3.6
   },
   {
-    "player": "Morocco Main Forward",
-    "team": "Morocco",
-    "score": 74.166,
-    "probability": 3.57
+    "player": "Netherlands Creative Midfielder",
+    "team": "Netherlands",
+    "score": 74.612,
+    "probability": 3.59
   },
   {
     "player": "Japan Main Forward",
     "team": "Japan",
     "score": 73.88,
-    "probability": 3.56
+    "probability": 3.55
   },
   {
     "player": "Turkey Main Forward",
