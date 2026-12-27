@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:44:49.901Z",
+  "generatedAt": "2026-12-27T10:50:56.316Z",
   "groupTables": {
     "A": [
       {
@@ -943,42 +943,46 @@
   "winnerProbabilities": [
     {
       "team": "Argentina",
-      "winProbability": 27.11
+      "winProbability": 26.79
     },
     {
       "team": "France",
-      "winProbability": 26.78
+      "winProbability": 26.56
     },
     {
       "team": "Brazil",
-      "winProbability": 26.13
+      "winProbability": 26.08
     },
     {
       "team": "Spain",
-      "winProbability": 9.64
+      "winProbability": 10.15
     },
     {
       "team": "England",
-      "winProbability": 7.69
+      "winProbability": 7.83
     },
     {
       "team": "Netherlands",
-      "winProbability": 1.31
+      "winProbability": 1.47
     },
     {
       "team": "Portugal",
-      "winProbability": 0.86
+      "winProbability": 0.7
     },
     {
       "team": "Germany",
-      "winProbability": 0.45
+      "winProbability": 0.38
     },
     {
-      "team": "Morocco",
+      "team": "Croatia",
       "winProbability": 0.02
     },
     {
       "team": "Belgium",
+      "winProbability": 0.01
+    },
+    {
+      "team": "Uruguay",
       "winProbability": 0.01
     },
     {
@@ -1019,6 +1023,10 @@
     },
     {
       "team": "Scotland",
+      "winProbability": 0
+    },
+    {
+      "team": "Morocco",
       "winProbability": 0
     },
     {
@@ -1075,10 +1083,6 @@
     },
     {
       "team": "Saudi Arabia",
-      "winProbability": 0
-    },
-    {
-      "team": "Uruguay",
       "winProbability": 0
     },
     {
@@ -1128,10 +1132,6 @@
     {
       "team": "Panama",
       "winProbability": 0
-    },
-    {
-      "team": "Croatia",
-      "winProbability": 0
     }
   ],
   "qualificationProbabilities": [
@@ -1139,89 +1139,89 @@
       "team": "Mexico",
       "group": "A",
       "qualifyProbability": 100,
-      "groupWinProbability": 88.22,
-      "runnerUpProbability": 11.28,
-      "thirdPlaceQualifyProbability": 0.5
+      "groupWinProbability": 87.84,
+      "runnerUpProbability": 11.68,
+      "thirdPlaceQualifyProbability": 0.48
     },
     {
       "team": "South Korea",
       "group": "A",
-      "qualifyProbability": 93.43,
-      "groupWinProbability": 10.27,
-      "runnerUpProbability": 65.27,
-      "thirdPlaceQualifyProbability": 17.89
+      "qualifyProbability": 92.62,
+      "groupWinProbability": 10.68,
+      "runnerUpProbability": 64.25,
+      "thirdPlaceQualifyProbability": 17.69
     },
     {
       "team": "Czechia",
       "group": "A",
-      "qualifyProbability": 73.68,
-      "groupWinProbability": 1.51,
-      "runnerUpProbability": 23.45,
-      "thirdPlaceQualifyProbability": 48.72
+      "qualifyProbability": 74.52,
+      "groupWinProbability": 1.48,
+      "runnerUpProbability": 24.07,
+      "thirdPlaceQualifyProbability": 48.97
     },
     {
       "team": "South Africa",
       "group": "A",
-      "qualifyProbability": 0.1,
+      "qualifyProbability": 0.15,
       "groupWinProbability": 0,
       "runnerUpProbability": 0,
-      "thirdPlaceQualifyProbability": 0.1
+      "thirdPlaceQualifyProbability": 0.15
     },
     {
       "team": "Switzerland",
       "group": "B",
       "qualifyProbability": 100,
-      "groupWinProbability": 99.14,
-      "runnerUpProbability": 0.7,
+      "groupWinProbability": 99.12,
+      "runnerUpProbability": 0.72,
       "thirdPlaceQualifyProbability": 0.16
     },
     {
       "team": "Canada",
       "group": "B",
-      "qualifyProbability": 81.13,
-      "groupWinProbability": 0.58,
-      "runnerUpProbability": 62.86,
-      "thirdPlaceQualifyProbability": 17.69
+      "qualifyProbability": 81.24,
+      "groupWinProbability": 0.6,
+      "runnerUpProbability": 63.16,
+      "thirdPlaceQualifyProbability": 17.48
     },
     {
       "team": "Bosnia and Herzegovina",
       "group": "B",
-      "qualifyProbability": 58.14,
-      "groupWinProbability": 0.26,
-      "runnerUpProbability": 29.43,
-      "thirdPlaceQualifyProbability": 28.45
+      "qualifyProbability": 57.48,
+      "groupWinProbability": 0.23,
+      "runnerUpProbability": 28.84,
+      "thirdPlaceQualifyProbability": 28.41
     },
     {
       "team": "Qatar",
       "group": "B",
-      "qualifyProbability": 13.87,
-      "groupWinProbability": 0.02,
-      "runnerUpProbability": 7.01,
-      "thirdPlaceQualifyProbability": 6.84
+      "qualifyProbability": 14.11,
+      "groupWinProbability": 0.05,
+      "runnerUpProbability": 7.28,
+      "thirdPlaceQualifyProbability": 6.78
     },
     {
       "team": "Brazil",
       "group": "C",
       "qualifyProbability": 100,
-      "groupWinProbability": 99.92,
-      "runnerUpProbability": 0.08,
+      "groupWinProbability": 99.9,
+      "runnerUpProbability": 0.1,
       "thirdPlaceQualifyProbability": 0
     },
     {
       "team": "Morocco",
       "group": "C",
       "qualifyProbability": 100,
-      "groupWinProbability": 0.08,
-      "runnerUpProbability": 99.79,
-      "thirdPlaceQualifyProbability": 0.13
+      "groupWinProbability": 0.1,
+      "runnerUpProbability": 99.82,
+      "thirdPlaceQualifyProbability": 0.08
     },
     {
       "team": "Scotland",
       "group": "C",
-      "qualifyProbability": 75.52,
+      "qualifyProbability": 75.43,
       "groupWinProbability": 0,
-      "runnerUpProbability": 0.13,
-      "thirdPlaceQualifyProbability": 75.39
+      "runnerUpProbability": 0.08,
+      "thirdPlaceQualifyProbability": 75.35
     },
     {
       "team": "Haiti",
@@ -1234,58 +1234,58 @@
     {
       "team": "USA",
       "group": "D",
-      "qualifyProbability": 98.76,
-      "groupWinProbability": 69.61,
-      "runnerUpProbability": 23.45,
-      "thirdPlaceQualifyProbability": 5.7
+      "qualifyProbability": 98.87,
+      "groupWinProbability": 70.62,
+      "runnerUpProbability": 22.89,
+      "thirdPlaceQualifyProbability": 5.36
     },
     {
       "team": "Turkey",
       "group": "D",
-      "qualifyProbability": 88.69,
-      "groupWinProbability": 22.64,
-      "runnerUpProbability": 45.67,
-      "thirdPlaceQualifyProbability": 20.38
+      "qualifyProbability": 88.22,
+      "groupWinProbability": 21.98,
+      "runnerUpProbability": 46.07,
+      "thirdPlaceQualifyProbability": 20.17
     },
     {
       "team": "Australia",
       "group": "D",
-      "qualifyProbability": 69.79,
-      "groupWinProbability": 7.5,
-      "runnerUpProbability": 27.23,
-      "thirdPlaceQualifyProbability": 35.06
+      "qualifyProbability": 68.54,
+      "groupWinProbability": 7.16,
+      "runnerUpProbability": 27.51,
+      "thirdPlaceQualifyProbability": 33.87
     },
     {
       "team": "Paraguay",
       "group": "D",
-      "qualifyProbability": 13.65,
-      "groupWinProbability": 0.25,
-      "runnerUpProbability": 3.65,
-      "thirdPlaceQualifyProbability": 9.75
+      "qualifyProbability": 14.13,
+      "groupWinProbability": 0.24,
+      "runnerUpProbability": 3.53,
+      "thirdPlaceQualifyProbability": 10.36
     },
     {
       "team": "Germany",
       "group": "E",
       "qualifyProbability": 100,
-      "groupWinProbability": 99.24,
-      "runnerUpProbability": 0.73,
-      "thirdPlaceQualifyProbability": 0.03
+      "groupWinProbability": 99.16,
+      "runnerUpProbability": 0.84,
+      "thirdPlaceQualifyProbability": 0
     },
     {
       "team": "Ecuador",
       "group": "E",
-      "qualifyProbability": 99.9,
-      "groupWinProbability": 0.69,
-      "runnerUpProbability": 84.13,
-      "thirdPlaceQualifyProbability": 15.08
+      "qualifyProbability": 99.81,
+      "groupWinProbability": 0.76,
+      "runnerUpProbability": 84.26,
+      "thirdPlaceQualifyProbability": 14.79
     },
     {
       "team": "Côte d'Ivoire",
       "group": "E",
-      "qualifyProbability": 94.22,
-      "groupWinProbability": 0.07,
-      "runnerUpProbability": 15.14,
-      "thirdPlaceQualifyProbability": 79.01
+      "qualifyProbability": 94.37,
+      "groupWinProbability": 0.08,
+      "runnerUpProbability": 14.9,
+      "thirdPlaceQualifyProbability": 79.39
     },
     {
       "team": "Curaçao",
@@ -1299,57 +1299,57 @@
       "team": "Netherlands",
       "group": "F",
       "qualifyProbability": 100,
-      "groupWinProbability": 99.03,
-      "runnerUpProbability": 0.96,
+      "groupWinProbability": 99.16,
+      "runnerUpProbability": 0.83,
       "thirdPlaceQualifyProbability": 0.01
     },
     {
       "team": "Japan",
       "group": "F",
-      "qualifyProbability": 92.99,
-      "groupWinProbability": 0.92,
-      "runnerUpProbability": 83.57,
-      "thirdPlaceQualifyProbability": 8.5
+      "qualifyProbability": 92.76,
+      "groupWinProbability": 0.8,
+      "runnerUpProbability": 82.74,
+      "thirdPlaceQualifyProbability": 9.22
     },
     {
       "team": "Sweden",
       "group": "F",
-      "qualifyProbability": 59.4,
-      "groupWinProbability": 0.05,
-      "runnerUpProbability": 14.96,
-      "thirdPlaceQualifyProbability": 44.39
+      "qualifyProbability": 58.89,
+      "groupWinProbability": 0.04,
+      "runnerUpProbability": 15.64,
+      "thirdPlaceQualifyProbability": 43.21
     },
     {
       "team": "Tunisia",
       "group": "F",
-      "qualifyProbability": 2.75,
+      "qualifyProbability": 3.13,
       "groupWinProbability": 0,
-      "runnerUpProbability": 0.51,
-      "thirdPlaceQualifyProbability": 2.24
+      "runnerUpProbability": 0.79,
+      "thirdPlaceQualifyProbability": 2.34
     },
     {
       "team": "Belgium",
       "group": "G",
       "qualifyProbability": 100,
-      "groupWinProbability": 97.97,
-      "runnerUpProbability": 2,
-      "thirdPlaceQualifyProbability": 0.03
+      "groupWinProbability": 97.75,
+      "runnerUpProbability": 2.23,
+      "thirdPlaceQualifyProbability": 0.02
     },
     {
       "team": "Iran",
       "group": "G",
-      "qualifyProbability": 98.91,
-      "groupWinProbability": 1.71,
-      "runnerUpProbability": 74.59,
-      "thirdPlaceQualifyProbability": 22.61
+      "qualifyProbability": 99.18,
+      "groupWinProbability": 1.89,
+      "runnerUpProbability": 74.25,
+      "thirdPlaceQualifyProbability": 23.04
     },
     {
       "team": "Egypt",
       "group": "G",
-      "qualifyProbability": 92.74,
-      "groupWinProbability": 0.32,
-      "runnerUpProbability": 23.41,
-      "thirdPlaceQualifyProbability": 69.01
+      "qualifyProbability": 92.79,
+      "groupWinProbability": 0.36,
+      "runnerUpProbability": 23.52,
+      "thirdPlaceQualifyProbability": 68.91
     },
     {
       "team": "New Zealand",
@@ -1363,25 +1363,25 @@
       "team": "Spain",
       "group": "H",
       "qualifyProbability": 100,
-      "groupWinProbability": 98.06,
-      "runnerUpProbability": 1.94,
+      "groupWinProbability": 97.75,
+      "runnerUpProbability": 2.25,
       "thirdPlaceQualifyProbability": 0
     },
     {
       "team": "Uruguay",
       "group": "H",
       "qualifyProbability": 100,
-      "groupWinProbability": 1.94,
-      "runnerUpProbability": 98.06,
+      "groupWinProbability": 2.25,
+      "runnerUpProbability": 97.75,
       "thirdPlaceQualifyProbability": 0
     },
     {
       "team": "Saudi Arabia",
       "group": "H",
-      "qualifyProbability": 36.61,
+      "qualifyProbability": 37.32,
       "groupWinProbability": 0,
       "runnerUpProbability": 0,
-      "thirdPlaceQualifyProbability": 36.61
+      "thirdPlaceQualifyProbability": 37.32
     },
     {
       "team": "Cabo Verde",
@@ -1395,57 +1395,57 @@
       "team": "France",
       "group": "I",
       "qualifyProbability": 100,
-      "groupWinProbability": 100,
-      "runnerUpProbability": 0,
-      "thirdPlaceQualifyProbability": 0
-    },
-    {
-      "team": "Senegal",
-      "group": "I",
-      "qualifyProbability": 95.61,
-      "groupWinProbability": 0,
-      "runnerUpProbability": 77.35,
-      "thirdPlaceQualifyProbability": 18.26
-    },
-    {
-      "team": "Norway",
-      "group": "I",
-      "qualifyProbability": 80.26,
-      "groupWinProbability": 0,
-      "runnerUpProbability": 22.62,
-      "thirdPlaceQualifyProbability": 57.64
-    },
-    {
-      "team": "Iraq",
-      "group": "I",
-      "qualifyProbability": 0.05,
-      "groupWinProbability": 0,
-      "runnerUpProbability": 0.03,
-      "thirdPlaceQualifyProbability": 0.02
-    },
-    {
-      "team": "Argentina",
-      "group": "J",
-      "qualifyProbability": 100,
       "groupWinProbability": 99.99,
       "runnerUpProbability": 0.01,
       "thirdPlaceQualifyProbability": 0
     },
     {
+      "team": "Senegal",
+      "group": "I",
+      "qualifyProbability": 95.86,
+      "groupWinProbability": 0.01,
+      "runnerUpProbability": 77.56,
+      "thirdPlaceQualifyProbability": 18.29
+    },
+    {
+      "team": "Norway",
+      "group": "I",
+      "qualifyProbability": 81.21,
+      "groupWinProbability": 0,
+      "runnerUpProbability": 22.42,
+      "thirdPlaceQualifyProbability": 58.79
+    },
+    {
+      "team": "Iraq",
+      "group": "I",
+      "qualifyProbability": 0.01,
+      "groupWinProbability": 0,
+      "runnerUpProbability": 0.01,
+      "thirdPlaceQualifyProbability": 0
+    },
+    {
+      "team": "Argentina",
+      "group": "J",
+      "qualifyProbability": 100,
+      "groupWinProbability": 100,
+      "runnerUpProbability": 0,
+      "thirdPlaceQualifyProbability": 0
+    },
+    {
       "team": "Austria",
       "group": "J",
-      "qualifyProbability": 99.13,
-      "groupWinProbability": 0.01,
-      "runnerUpProbability": 94.5,
-      "thirdPlaceQualifyProbability": 4.62
+      "qualifyProbability": 98.82,
+      "groupWinProbability": 0,
+      "runnerUpProbability": 93.93,
+      "thirdPlaceQualifyProbability": 4.89
     },
     {
       "team": "Algeria",
       "group": "J",
-      "qualifyProbability": 73.59,
+      "qualifyProbability": 73.73,
       "groupWinProbability": 0,
-      "runnerUpProbability": 5.49,
-      "thirdPlaceQualifyProbability": 68.1
+      "runnerUpProbability": 6.07,
+      "thirdPlaceQualifyProbability": 67.66
     },
     {
       "team": "Jordan",
@@ -1459,33 +1459,33 @@
       "team": "Portugal",
       "group": "K",
       "qualifyProbability": 100,
-      "groupWinProbability": 71.51,
-      "runnerUpProbability": 28.49,
+      "groupWinProbability": 71.83,
+      "runnerUpProbability": 28.17,
       "thirdPlaceQualifyProbability": 0
     },
     {
       "team": "Colombia",
       "group": "K",
-      "qualifyProbability": 99.98,
-      "groupWinProbability": 28.49,
-      "runnerUpProbability": 70.95,
-      "thirdPlaceQualifyProbability": 0.54
+      "qualifyProbability": 99.96,
+      "groupWinProbability": 28.17,
+      "runnerUpProbability": 71.16,
+      "thirdPlaceQualifyProbability": 0.63
     },
     {
       "team": "Congo DR",
       "group": "K",
-      "qualifyProbability": 32.94,
+      "qualifyProbability": 32.6,
       "groupWinProbability": 0,
-      "runnerUpProbability": 0.55,
-      "thirdPlaceQualifyProbability": 32.39
+      "runnerUpProbability": 0.67,
+      "thirdPlaceQualifyProbability": 31.93
     },
     {
       "team": "Uzbekistan",
       "group": "K",
-      "qualifyProbability": 12.88,
+      "qualifyProbability": 12.62,
       "groupWinProbability": 0,
-      "runnerUpProbability": 0.01,
-      "thirdPlaceQualifyProbability": 12.87
+      "runnerUpProbability": 0,
+      "thirdPlaceQualifyProbability": 12.62
     },
     {
       "team": "England",
@@ -1498,18 +1498,18 @@
     {
       "team": "Croatia",
       "group": "L",
-      "qualifyProbability": 99.45,
+      "qualifyProbability": 99.54,
       "groupWinProbability": 0,
-      "runnerUpProbability": 99.38,
-      "thirdPlaceQualifyProbability": 0.07
+      "runnerUpProbability": 99.49,
+      "thirdPlaceQualifyProbability": 0.05
     },
     {
       "team": "Ghana",
       "group": "L",
-      "qualifyProbability": 61.83,
+      "qualifyProbability": 62.09,
       "groupWinProbability": 0,
-      "runnerUpProbability": 0.62,
-      "thirdPlaceQualifyProbability": 61.21
+      "runnerUpProbability": 0.51,
+      "thirdPlaceQualifyProbability": 61.58
     },
     {
       "team": "Panama",
